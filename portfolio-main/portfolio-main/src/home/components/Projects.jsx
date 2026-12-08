@@ -27,10 +27,10 @@ export const Projects = () => {
               />
             </div>
             <div className="space-y-1">
-              <p className="font-medium leading-tight text-title-light dark:text-title-dark">
+              <p className="font-medium leading-tight text-title-light dark:text-white">
                 {project.name}
               </p>
-              <p className="text-text-light dark:text-text-dark">
+              <p className="text-text-light dark:text-white">
                 {project.summary}
               </p>
             </div>

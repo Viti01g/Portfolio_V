@@ -37,7 +37,7 @@ export const ProjectsList = ({ projects }) => {
             
             <div className="space-y-2">
               <div className="flex items-start justify-between gap-2">
-                <p className="font-medium leading-tight text-title-light dark:text-title-dark group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
+                <p className="font-medium leading-tight text-title-light dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
                   {project.name}
                 </p>
                 {project.isGitHubRepo && (
@@ -45,13 +45,13 @@ export const ProjectsList = ({ projects }) => {
                 )}
               </div>
               
-              <p className="text-text-light dark:text-text-dark text-sm line-clamp-2">
+              <p className="text-text-light dark:text-white text-sm line-clamp-2">
                 {project.summary}
               </p>
               
               {/* Información adicional para repos de GitHub */}
               {project.isGitHubRepo && (
-                <div className="flex gap-3 text-xs text-text-light/70 dark:text-text-dark/70">
+                <div className="flex gap-3 text-xs text-text-light/70 dark:text-white/70">
                   {project.language && (
                     <span className="flex items-center gap-1">
                       <span className="w-2 h-2 rounded-full bg-blue-500"></span>
